@@ -188,7 +188,3 @@ All REST endpoints are mounted under `/api/v1` in `backend/src/app.js` (with the
 | `/api/v1/admin` | User management, gig approvals, payment/fraud monitoring, and platform analytics |
 
 ---
-
-## License
-
-This project is licensed under the **ISC** License.
