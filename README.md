@@ -10,7 +10,7 @@ SkillSphere is a full-stack freelance marketplace and collaboration platform tha
 - **Email/Password Registration & Login** with JWT authentication and `bcrypt` password hashing
 - **Google OAuth** sign-in (`@react-oauth/google` + `google-auth-library`)
 - **Email Verification** & **Forgot / Reset Password** flows
-- **Two-Factor Authentication (2FA)** using TOTP (`speakeasy` & `qrcode`)
+- **Two-Factor Authentication (2FA)** via 6-digit email OTP codes (`crypto` + Nodemailer)
 
 ### Client Features
 - **Post & Manage Gigs** with file attachments (Cloudinary) and milestone breakdowns
@@ -30,7 +30,7 @@ SkillSphere is a full-stack freelance marketplace and collaboration platform tha
 ### Real-Time Communication & Notifications
 - **Real-Time Chat** powered by Socket.IO with typing indicators, read receipts, online user presence, and file attachments
 - **1-on-1 Video Calls** using WebRTC signaling over Socket.IO (`call:initiate`, `call:answer`, `call:reject`, `call:ice-candidate`, `call:end`) with audio/video mute toggles
-- **In-App & Email Notifications** (`nodemailer` / `resend`)
+- **In-App & Email Notifications** (`nodemailer`)
 - **Automated Milestone Reminders** via `node-cron` (7-day, 3-day, and 1-day deadline reminders)
 
 ### Admin Dashboard
@@ -48,9 +48,9 @@ SkillSphere is a full-stack freelance marketplace and collaboration platform tha
 | :--- | :--- |
 | **Frontend** | React 19, Vite, Tailwind CSS v4, React Router DOM, Axios, Socket.IO Client, Recharts, Lucide React, `@react-oauth/google`, Day.js |
 | **Backend** | Node.js (ES Modules), Express 5, MongoDB, Mongoose, Socket.IO, `node-cron` |
-| **Auth & Security** | JWT (`jsonwebtoken`), `bcrypt`, `google-auth-library`, `speakeasy`, `qrcode` |
+| **Auth & Security** | JWT (`jsonwebtoken`), `bcrypt`, `google-auth-library`, `crypto` (email 2FA OTPs) |
 | **Payments & Media** | Razorpay, Cloudinary, Multer, `multer-storage-cloudinary` |
-| **Email** | Nodemailer, Resend |
+| **Email** | Nodemailer |
 
 ---
 
